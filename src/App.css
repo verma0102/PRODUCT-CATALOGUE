@@ -1,0 +1,427 @@
+/* src/styles.css */
+body { font-family: Arial, sans-serif; background:#f0f0f0; padding:20px; }
+h5{
+ font-size: 22px;
+    font-weight: 700;
+}
+#catalogue,#catalogue1,#catalogue2,#catalogue3,#catalogue4,#catalogue5,#catalogue6,#catalogue7,#catalogue8,#catalogue9,#catalogue10,#catalogue11,#catalogue12,#catalogue13,#catalogue14,#catalogue15,#catalogue16 {
+    width: 210mm;       /* A4 width */
+  min-height: 297mm;  
+  overflow: hidden;
+    height: 297mm;
+}
+.controls { text-align:center; margin-bottom:12px; }
+.controls button { padding:8px 14px; font-size:16px; cursor:pointer; }
+
+/* Catalogue area (white A4-like card) */
+.catalogue { display:flex; justify-content:center; }
+.page {
+  width: 210mm;               /* A4 width */
+  min-height: 297mm;          /* A4 height */
+  background: white;
+  padding: 16mm;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+  color: #222;
+}
+
+/* Title */
+.title { font-size: 18px; margin:0 0 12px 0; }
+
+/* Row */
+.main-row { display:flex; gap: 18px; align-items:flex-start; margin-bottom: 12px; }
+.left-col { flex:1; text-align:center; }
+.right-col { width: 220px; text-align:center; }
+
+/* Images */
+.product-image { width:100%; max-width:420px; height:auto; border:1px solid #ddd; background:#fff; }
+.drawing { width:100%; height:auto; border:1px solid #ddd; padding:6px; background:#fff; }
+
+/* Table */
+.spec-table { width:100%; border-collapse:collapse; margin-top: 8px; }
+.spec-table th, .spec-table td { padding:8px; border:1px solid #ccc; text-align:left; font-size:13px; }
+.spec-table thead th { background:#f5f5f5; }
+
+/* Footer note */
+.footer-note { margin-top: 16px; font-size:12px; color:#555; }
+
+/* Page break if you want multiple pages when printing */
+@media print {
+  .page { page-break-after: always; }
+}
+
+
+.full_pdf_bg{
+  background-color: hsla(78, 15%, 55%, 0.337);
+}
+   .cover {
+      background: linear-gradient(135deg, hsla(78, 15%, 55%, 0.272) 70%, hsla(0, 0%, 9%, 0.803) 100%);
+      min-height: 100%;
+      padding:20px 20px 1px;
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+    }
+    .red-circle {
+      width: 59%;
+    height: 432px;
+    border-radius: 50%;
+    border: 25px solid #939d7b;
+    position: absolute;
+    box-shadow: 2px 2px 2px #fff;
+    top: 35%;
+    right: -67px;
+    transform: translateY(-54%);
+    }
+    .red-circle img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 8px solid #111;
+      position: relative;
+      top: -25px;
+      left: -25px;
+    }
+    .logo {
+    background: #fff;
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 30%;
+    border-radius:0 0 0 20px ;
+    }
+    .main-title {
+        font-size: 46px;
+    font-weight: 900;
+    width: 74%;
+    color: #2B2E64;
+    margin-top: -50px;
+    }
+    .highlight {
+      color: #e50914;
+    }
+    .sub-text {
+    font-size: 17px;
+    margin-top: 28px;
+    font-weight: 600;
+    border-bottom: 2px solid #171717;
+    width: 46%;
+    }
+    .presented {
+      font-size: 14px;
+      margin-top: 30px;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+    .image_main_footer{
+          margin-bottom: -42px;
+    width: 86%;
+    margin-left: -35px;
+    }
+    .image_main_footer img{
+      width: 100%;
+    }
+    .footer strong{
+      font-size: 18px;
+      margin-bottom: 10px;
+      font-weight: 800;
+      display: inline-block;
+    }
+    .footer a {
+         display: flex;
+       color: #101010;
+    text-decoration: none;
+    gap: 10px;
+    align-items: start;
+    font-size: 16px;
+    width: 50%;
+    font-weight: 600;
+    line-height: 25px;
+    margin-bottom: 10px;
+    }
+    .footer i{
+      font-size: 23px;
+    background: #fff;
+    padding: 10px;
+    width: 49px;
+    border-radius: 10px;
+    }
+
+   .about-banner {
+  position: relative;
+  background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), /* overlay color */
+    url("./images/about_banner.jpg");                  /* background image */
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.about_banner_logo{
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.about_banner_logo img{
+  width: 30%;
+}
+.about-banner_content{
+  position: relative;
+
+}
+.about-banner_content::before{
+ content: "";
+ position: absolute;
+ left: 0;
+ bottom: 0;
+ background: #939d7b;
+ width:40%;
+ height: 3px;
+}
+.solution_box{
+  border-color: #939d7b;
+}
+.solution_box i {
+     background: #939D7B;
+    color: #fff;
+    padding: 20px 33px;
+    margin-left: 30x;
+    display: inline-block;
+    margin-left: 12px;
+    margin-top: 12px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 900;
+}
+.solution_box h5{
+  font-size: 18px !important;
+  font-weight: 700;
+}
+.full_pdf_about{
+ background: 
+    linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), /* overlay color */
+    url("./images/about_bg.png");                     /* background image */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  width: 100%;
+}
+.full_pdf_about::before {
+    content: "";
+    position: absolute;
+    background: url(./src/images/footer.webp);
+    bottom: 0px;
+    width: 100%;
+    height: 85px;
+    background-size: cover;
+}
+.footer_bg{
+  position: relative;
+}
+.footer_bg::before{
+    content: "";
+    position: absolute;
+    background: url(./src/images/footer.webp);
+    bottom: 0px;
+    width: 100%;
+    height: 85px;
+    background-size: cover;
+    z-index: 1;
+}
+
+
+/* product catalogue pages*/
+ .product-list {
+      background: #2d4a2d24; /* dark green */
+      color: white;
+      padding: 40px;
+      margin: auto;
+    }
+    .product-list h2 {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .beauty-text {
+      font-family: "Brush Script MT", cursive;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #f4f4f4;
+    }
+    .product-list h4 {
+      margin-top: 25px;
+      font-weight: bold;
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+      padding-bottom: 5px;
+    }
+    .product-list a {
+      display: block;
+      color: #f4f4f4;
+      text-decoration: none;
+      margin: 6px 0;
+      transition: all 0.3s;
+    }
+    .product-list a:hover {
+      color: #ffd700; /* hover effect */
+      padding-left: 5px;
+    }
+
+
+    .product_info_main{
+      position: relative;
+      padding: 3% 40% 3% 3%;
+      background: linear-gradient(to bottom, #939d7b, #f0f0f0);
+      border: 1px solid #eee;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .product_info_main::before{
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      background:url("./images/InjectionmouldingClampingdevices.webp");
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 40%;
+    height: 222px;
+    z-index: 2;
+    border-radius: 20px 0;
+    }
+    .product_info_main::after{
+     content: "";
+    position: absolute;
+    right: 0;
+    top: -40px;
+    background: #939d7b;
+    width: 43%;
+    height: 50px;
+    z-index: 0;
+    border-radius: 52px 0 0 0;
+    z-index: 1;
+    }
+    .product_info_hdad_main::before{
+background: url("./images/cliemping.png");
+background-size:100%;
+background-repeat: no-repeat;
+}
+.product_info_press::before{
+  background: url("./images/pressShopToolClampingDevices.webp");
+background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+    .product_list_main a{
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #171717;
+
+    }
+
+    /* product details */
+    .line_pro_h{
+      height: 2px;
+      width: 49%;
+    }
+    .line_pro_h_hd{
+      font-size: 18px;
+    }
+    .product_image_hei{
+      height: 245px;
+    }
+
+    .section-title {
+    background-color: #939D7A;
+    color: white;
+   padding: 5px 15px;
+    border-radius: 4px;
+    /* font-size: 1.25rem; */
+  }
+
+  .product-block {
+    page-break-inside: avoid; /* Avoid breaking product mid-page in PDF */
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px dashed #ccc;
+  }
+  .product-block strong{
+    color:#2b2e64;
+  }
+
+  .table thead {
+     background-color: #2b2e64;
+    color: #fff;
+  }
+.table thead th{
+  font-weight: 300;
+  font-size: 13px;
+}
+.table tbody td{
+  font-size: 12px;
+}
+  .table-striped tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9;
+  }
+
+  .product-image {
+    max-height: 180px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+  }
+  .log_table_fs thead th{
+    font-size: 7px;
+  }
+  .log_table_fs tbody td{
+    font-size: 9px;
+  }
+  .log_table_fs tbody td:first-child{
+    width: 52px;
+  }
+  .log_table_fs tbody td:nth-child(2){
+    width: 80px;
+  }
+  .log_table_h{
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .graph_ps_ab{
+    position: absolute;
+    right: 6px;
+    width: 388px;
+    top: 67%;
+  }
+  .graph_ps_ab img{
+    height: 141px;
+  }
+  .log_second_pd{
+    padding-top: 5rem;
+  }
+  .produ_list_hmain a{
+    font-size: 13px;
+  }
+  .produ_list_hmain .card-body {
+    padding: 0 16px;
+    height: 58px;
+  }
+   .produ_list_hmain .row{
+    margin-top: 2px;
+   }
+   .produ_list_hmain .card .img{
+    height: 162px;
+   }
+  /* p {
+    font-size: 0.95rem;
+  } */
